@@ -1,0 +1,41 @@
+# secrets
+.env
+.secrets/
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# node / next
+node_modules/
+.next/
+out/
+.turbo/
+
+# static export artifacts
+dist/
+.static-build/
+next-env.d.ts
+*.tsbuildinfo
+
+# generated artifacts (regenerate with `py generate.py`)
+data/images/
+public/invoices/
+results/*.json
+results/*.md
+!results/.gitkeep
+
+# os / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/

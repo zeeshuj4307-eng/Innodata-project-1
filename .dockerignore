@@ -1,0 +1,26 @@
+.git
+.gitignore
+.next
+node_modules
+*.log
+
+# secrets never enter the image; Cloud Run gets them from Secret Manager
+.env
+.env.*
+
+# full-resolution source scans are only used by the Python pipeline;
+# the site serves the web-optimised mirrors in public/invoices
+data/images
+
+# python side of the project is not part of the web image
+__pycache__
+*.py[cod]
+.venv
+venv
+
+# docs and local editor state
+README.md
+.vscode
+.idea
+.DS_Store
+Thumbs.db

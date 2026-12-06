@@ -1,0 +1,30 @@
+# Upload filter for `gcloud run deploy --source .`
+#
+# Deliberately NOT derived from .gitignore: that file excludes public/invoices/
+# and results/*.json as regenerable build artifacts, but the deployed image
+# needs both (document thumbnails and the benchmark page). .env is excluded --
+# the key is injected from Secret Manager at runtime.
+
+.gcloudignore
+.git
+.gitignore
+.dockerignore
+.next
+node_modules
+__pycache__
+*.py[cod]
+.venv
+venv
+*.log
+
+# never upload the key
+.env
+.env.*
+
+# full-resolution scans are Python-only; the site uses public/invoices
+data/images
+
+.vscode
+.idea
+.DS_Store
+Thumbs.db

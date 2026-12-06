@@ -1,0 +1,15 @@
+# FinAudit-VTF — Python pipeline dependencies
+# generate.py    -> deterministic synthetic document factory
+# evaluate.py    -> Gemini vision benchmark + verifier scoring
+# app.py         -> Streamlit inspector (optional; install separately if unused)
+#
+# Floors, not pins: the pipeline runs on CPython 3.10+ (tested on 3.14 with
+# matplotlib 3.11, Pillow 13, numpy 2.5, google-genai 0.8).
+matplotlib>=3.9
+Pillow>=10.4
+numpy>=1.26
+google-genai>=0.8
+python-dotenv>=1.0
+
+# optional: only needed for `py -m streamlit run app.py`
+streamlit>=1.39
